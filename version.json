@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-16",
+  "installer": "Budget-Setup-1.1.0.exe",
+  "download_url": "https://github.com/dafilez2018/budget-app-releases/releases/download/v1.1.0/Budget-Setup-1.1.0.exe",
+  "sha256": "8af27b8c3f7110186beb0cd4aa8fe127327dc94a1da36a568343d26ab5ec77e3",
+  "notes": "Setup help, paycheck calendar, other income, optional alerts, Envelopes with Plan by Date or Amount, goal purchases, and app updates."
+}
