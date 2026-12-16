@@ -1,5 +1,13 @@
 # Budget release notes
 
+## 1.1.1 (2026-12-16)
+
+- The goal purchase page title now matches the name in the menu.
+- The wear-out date is truly optional on every goal purchase. It stays hidden behind
+  "+ Add a wear-out date (optional)" until you add one.
+- Every goal purchase now has its own "Plan by" card, so you can plan by a date or by an amount.
+- The guide now uses the new names, "Goal Purchase" and "Envelopes".
+
 ## 1.1.0 (2026-12-16)
 
 - Setup help for alerts, and a pay-lag "days" field.
